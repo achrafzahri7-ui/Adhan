@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">مواقيت الصلاة</string>
+    <string name="nav_prayers">المواقيت</string>
+    <string name="nav_qibla">القبلة</string>
+    <string name="nav_adhkar">الأذكار</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="next_prayer_label">الصلاة القادمة</string>
+    <string name="remaining_time_prefix">متبقي</string>
+    <string name="prayer_fajr">الفجر</string>
+    <string name="prayer_sunrise">الشروق</string>
+    <string name="prayer_dhuhr">الظهر</string>
+    <string name="prayer_asr">العصر</string>
+    <string name="prayer_maghrib">المغرب</string>
+    <string name="prayer_isha">العشاء</string>
+    <string name="detect_location">تحديد موقعي</string>
+    <string name="choose_city">تغيير المدينة</string>
+    <string name="adhan_channel_name">تنبيهات الأذان</string>
+    <string name="adhan_channel_desc">إشعارات وأصوات الأذان عند دخول وقت الصلاة</string>
+    <string name="stop_adhan">إيقاف الأذان</string>
+    <string name="test_adhan">تجربة الأذان</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "مواقيت الصلاة",
+  "description": "تطبيق متكامل لمواقيت الصلاة والأذان بدقة عالية حسب موقعك، مع بوصلة القبلة والأذكار اليومية وتنبيهات الأذان.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
